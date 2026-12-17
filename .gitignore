@@ -1,0 +1,71 @@
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+out/
+*.tsbuildinfo
+
+# Caches and temporary files
+.cache/
+.vite/
+.eslintcache
+.turbo/
+*.local
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Local financial backups and exports
+/backups/
+/exports/
+/financial-backups/
+/financial-exports/
+*.bak
+*.backup
+*.old
+*.orig
+*.ofx
+*.qif
+*.qfx
+*.iif
+*.db
+*.sqlite
+*.sqlite3
+*-financial*.csv
+*-financeiro*.csv
+*-transactions*.csv
+*-lancamentos*.csv
+financial-data*.json
+local-financial-data*.json
+*export*.json
+*backup*.json
+
+# Personal editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.history/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
